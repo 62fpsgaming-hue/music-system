@@ -1,0 +1,209 @@
+/* ============================================
+   LOGO & BRANDING
+   ============================================ */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.logo-circle {
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    border-radius: 50%;
+}
+
+.logo-text {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ============================================
+   SIDEBAR TYPOGRAPHY
+   ============================================ */
+
+.sidebar-section h3 {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: var(--transition);
+    margin-bottom: 4px;
+}
+
+.nav-link:hover {
+    color: var(--color-text-primary);
+    background: rgba(16, 185, 129, 0.15);
+}
+
+.nav-link.active {
+    color: var(--color-primary);
+    background: rgba(16, 185, 129, 0.25);
+    border-left: 3px solid var(--color-primary);
+    padding-left: 9px;
+}
+
+.nav-link i {
+    width: 18px;
+    text-align: center;
+}
+
+/* ============================================
+   USER PROFILE SIDEBAR
+   ============================================ */
+
+.user-profile-sidebar img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-info p {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 2px;
+}
+
+.user-info span {
+    font-size: 11px;
+    color: var(--color-text-tertiary);
+}
+
+/* ============================================
+   HEADING STYLES
+   ============================================ */
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 20px;
+}
+
+.banner-text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+/* ============================================
+   PLAYER TEXT
+   ============================================ */
+
+.player-text h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 2px;
+}
+
+.player-text p {
+    font-size: 11px;
+    color: var(--color-text-tertiary);
+}
+
+/* ============================================
+   SONG & CARD TEXT
+   ============================================ */
+
+.song-details h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 2px;
+}
+
+.song-details p {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+}
+
+.album-card h3 {
+    padding: 12px 12px 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+}
+
+.album-card p {
+    padding: 0 12px 12px;
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+}
+
+/* ============================================
+   TIME DISPLAY
+   ============================================ */
+
+.time-display {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--color-text-tertiary);
+}
+
+.time-display .divider {
+    margin: 0 3px;
+}
+
+.song-time {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+    min-width: 45px;
+}
+
+.song-number {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    min-width: 25px;
+}
+
+/* ============================================
+   BADGE STYLES
+   ============================================ */
+
+.badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
